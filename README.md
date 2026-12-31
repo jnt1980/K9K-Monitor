@@ -7,11 +7,17 @@ Dual round-gauge dashboard for Android — DPF/regeneration, EGR, turbo, power, 
 
 ---
 
-## Features
+## Screenshots
 
-<img width="480" height="1066" alt="shot2-regen" src="https://github.com/user-attachments/assets/f42622d4-f014-4c1e-8fbc-bcd0889eab3c" />
-<img width="480" height="1066" alt="shot1-dpf" src="https://github.com/user-attachments/assets/51993a64-67f9-4bc7-828c-71f1577fdcc1" />
-<img width="480" height="1063" alt="shot3-injectors" src="https://github.com/user-attachments/assets/82395000-53e6-4b07-b0c9-27af4dc7bde0" />
+<p align="center">
+  <img width="30%" alt="DPF / Regeneration" src="https://github.com/user-attachments/assets/51993a64-67f9-4bc7-828c-71f1577fdcc1" />
+  &nbsp;&nbsp;
+  <img width="30%" alt="Regeneration progress" src="https://github.com/user-attachments/assets/f42622d4-f014-4c1e-8fbc-bcd0889eab3c" />
+  &nbsp;&nbsp;
+  <img width="30%" alt="Injector balance" src="https://github.com/user-attachments/assets/82395000-53e6-4b07-b0c9-27af4dc7bde0" />
+</p>
+
+## Features
 
 - **Dual round gauges** — DPF/Regeneration fixed on top, plus up to 2 more gauges you choose (EGR, Turbo, Injectors, Power, Engine, Drive, Faults, Regen+, Engine+, AdBlue).
 - **DPF / Regeneration health** — soot mass, distance since last regen, FAP in/out temperatures, regeneration status, success/failure counts.
