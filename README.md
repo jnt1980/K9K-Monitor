@@ -36,7 +36,7 @@ Renault, Dacia and Nissan models with the **1.5 dCi (K9K)** engine (e.g. Clio, C
 
 ## Support the project
 
-If K9K Monitor helps you, you can support its development. (Donation link coming soon.)
+If K9K Monitor helps you, you can support its development via the **Sponsor** button at the top of this page, or directly here: **https://revolut.me/jnt1980** — thank you!
 
 ## Disclaimer
 
